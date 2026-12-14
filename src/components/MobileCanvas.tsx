@@ -922,6 +922,7 @@ export default function MobileCanvas({ onToggleView, isMobileView }: { onToggleV
                             <option value={1}>시즌: 1</option>
                             <option value={2}>시즌: 2</option>
                             <option value={3}>시즌: 3</option>
+                            <option value={4}>시즌: 4</option>
                         </select>
                     </div>
                 </div>

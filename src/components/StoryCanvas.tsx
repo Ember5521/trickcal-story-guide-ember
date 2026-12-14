@@ -1929,6 +1929,7 @@ function StoryCanvasInner({ onToggleView, isMobileView }: { onToggleView: () => 
                             <option value={1}>시즌: 1</option>
                             <option value={2}>시즌: 2</option>
                             <option value={3}>시즌: 3</option>
+                            <option value={4}>시즌: 4</option>
                         </select>
                     </div>
                 </div>
@@ -2008,6 +2009,7 @@ function StoryCanvasInner({ onToggleView, isMobileView }: { onToggleView: () => 
                         <option value={1}>시즌: 1</option>
                         <option value={2}>시즌: 2</option>
                         <option value={3}>시즌: 3</option>
+                        <option value={4}>시즌: 4</option>
                     </select>
                 </div>
 
@@ -2098,7 +2100,7 @@ function StoryCanvasInner({ onToggleView, isMobileView }: { onToggleView: () => 
 
                         <div className="flex-grow overflow-y-auto p-6 custom-scrollbar bg-slate-950/20">
                             <div className="flex items-center gap-2 mb-6 p-1 bg-slate-800/50 rounded-2xl w-fit border border-slate-700/50">
-                                {['all', '1', '2', '3'].map((f) => (
+                                {['all', '1', '2', '3', '4'].map((f) => (
                                     <button
                                         key={f}
                                         onClick={() => setGalleryFolder(f)}
